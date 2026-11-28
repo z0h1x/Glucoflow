@@ -22,10 +22,10 @@
 
 <!-- LIVE RELEASE & APP SPEC BADGES -->
 <a href="https://github.com/z0h1x/GlucoFlow/releases">
-  <img src="https://img.shields.io/github/v/release/YOUR_USERNAME/GlucoFlow?style=for-the-badge&color=0D9488&label=Latest%20Release" alt="Latest Release" />
+  <img src="https://img.shields.io/github/v/release/z0h1x/GlucoFlow?style=for-the-badge&color=0D9488&label=Latest%20Release" alt="Latest Release" />
 </a>
 <a href="https://github.com/z0h1x/GlucoFlow/releases">
-  <img src="https://img.shields.io/github/downloads/YOUR_USERNAME/GlucoFlow/total?style=for-the-badge&color=1463F3&label=Downloads" alt="Total Downloads" />
+  <img src="https://img.shields.io/github/downloads/z0h1x/GlucoFlow/total?style=for-the-badge&color=1463F3&label=Downloads" alt="Total Downloads" />
 </a>
 <img src="https://img.shields.io/badge/Android-7.0%2B_(API_24%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=091B3A" alt="Android 7.0+" />
 <img src="https://img.shields.io/badge/Languages-EN_%E2%80%A2_FR_%E2%80%A2_AR-059669?style=for-the-badge&logo=googletranslate&logoColor=white" alt="EN FR AR" />
