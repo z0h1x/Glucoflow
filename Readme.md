@@ -11,7 +11,7 @@
 <br /><br />
 
 <!-- PRIMARY CTA & WEBSITE BADGES -->
-<a href="https://github.com/YOUR_USERNAME/GlucoFlow/releases/latest">
+<a href="https://github.com/z0h1x/GlucoFlow/releases/latest">
   <img src="https://img.shields.io/badge/Download_APK-v1.5.6_(Build_12)-059669?style=for-the-badge&logo=android&logoColor=white" alt="Download GlucoFlow APK" />
 </a>
 <a href="https://glucoflowapp.vercel.app">
@@ -21,10 +21,10 @@
 <br />
 
 <!-- LIVE RELEASE & APP SPEC BADGES -->
-<a href="https://github.com/YOUR_USERNAME/GlucoFlow/releases">
+<a href="https://github.com/z0h1x/GlucoFlow/releases">
   <img src="https://img.shields.io/github/v/release/YOUR_USERNAME/GlucoFlow?style=for-the-badge&color=0D9488&label=Latest%20Release" alt="Latest Release" />
 </a>
-<a href="https://github.com/YOUR_USERNAME/GlucoFlow/releases">
+<a href="https://github.com/z0h1x/GlucoFlow/releases">
   <img src="https://img.shields.io/github/downloads/YOUR_USERNAME/GlucoFlow/total?style=for-the-badge&color=1463F3&label=Downloads" alt="Total Downloads" />
 </a>
 <img src="https://img.shields.io/badge/Android-7.0%2B_(API_24%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=091B3A" alt="Android 7.0+" />
@@ -36,12 +36,12 @@
   <strong>GlucoFlow</strong> is a modern, clinical-grade Android diabetes companion combining a <strong>personalized 4-step bolus insulin calculator</strong>, a <strong>dual-mode blood glucose journal</strong>, multi-range glucose analytics, and doctor-ready PDF exports — all backed by instant Google Cloud Sync.
 </p>
 
-[Download APK](https://github.com/YOUR_USERNAME/GlucoFlow/releases/latest) •
+[Download APK](https://github.com/z0h1x/GlucoFlow/releases/latest) •
 [Official Website](https://glucoflowapp.vercel.app) •
 [Core Features](#-core-features) •
 [Install Guide](#-download--install) •
 [Build from Source](#-build-from-source) •
-[Report a Bug](https://github.com/YOUR_USERNAME/GlucoFlow/issues)
+[Report a Bug](https://github.com/z0h1x/GlucoFlow/issues)
 
 </div>
 
@@ -112,7 +112,7 @@
 
 ## 📲 Download & Install
 
-1. Open the [**Latest Release**](https://github.com/YOUR_USERNAME/GlucoFlow/releases/latest) page.
+1. Open the [**Latest Release**](https://github.com/z0h1x/GlucoFlow/releases/latest) page.
 2. Under **Assets**, tap **`glucoflow.apk`** to download.
 3. Open the downloaded `.apk` file on your Android device (**Android 7.0+**) and allow installation if prompted.
 4. Sign in with Google — your settings, history, and glucose journal sync automatically.
@@ -170,10 +170,10 @@ under the [MIT License](LICENSE-MIT) .
 <a href="https://glucoflowapp.vercel.app">
   <img src="https://img.shields.io/badge/🌐_Website-glucoflowapp.vercel.app-1463F3?style=for-the-badge" alt="Official Website" />
 </a>
-<a href="https://github.com/YOUR_USERNAME/GlucoFlow/releases/latest">
+<a href="https://github.com/z0h1x/GlucoFlow/releases/latest">
   <img src="https://img.shields.io/badge/📦_Download-Latest_APK-059669?style=for-the-badge" alt="Download Latest APK" />
 </a>
-<a href="https://github.com/YOUR_USERNAME/GlucoFlow/issues">
+<a href="https://github.com/z0h1x/GlucoFlow/issues">
   <img src="https://img.shields.io/badge/🐛_Issues-Report_a_Bug-0D9488?style=for-the-badge" alt="Report an Issue" />
 </a>
 
