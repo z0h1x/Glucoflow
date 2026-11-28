@@ -159,7 +159,7 @@
 
 ## 📄 License
 
-Dual-licensed under the [MIT License](LICENSE-MIT) **or** the [GNU GPL v3](LICENSE-GPL-3.0), at your option. See [LICENSE](LICENSE).
+under the [MIT License](LICENSE-MIT) .
 
 ---
 
